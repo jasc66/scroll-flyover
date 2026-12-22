@@ -1,0 +1,80 @@
+name: Showcase
+description: You built something with scroll-flyover. Tell us what, and what you needed.
+title: "[Showcase] "
+labels: [showcase]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing. This form is how the roadmap learns what people actually build
+        before more API is frozen. Every field except the first two is optional.
+
+  - type: input
+    id: link
+    attributes:
+      label: Where can we see it?
+      description: A public URL, a repo, or a short video. Say so if it is private.
+      placeholder: https://example.com
+    validations:
+      required: true
+
+  - type: dropdown
+    id: usage
+    attributes:
+      label: How do you use scroll-flyover?
+      multiple: true
+      options:
+        - npm library (import { mountScrollFlyover } from 'scroll-flyover')
+        - scroll-flyover/effects (grain, motion blur, depth of field)
+        - Claude Code skill (npx scroll-flyover)
+        - A build the skill generated, with the engine vendored in
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "`npm ls scroll-flyover`, or the commit if you vendored the engine."
+      placeholder: "scroll-flyover@1.11.0"
+
+  - type: dropdown
+    id: framework
+    attributes:
+      label: What hosts it?
+      options:
+        - Plain HTML / static site
+        - Next.js
+        - Another React setup
+        - Vue / Nuxt
+        - Astro
+        - Something else
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: features
+    attributes:
+      label: Which parts do you rely on?
+      description: This tells us what must never break.
+      options:
+        - label: renderAt() / resume() for capture or exact screenshots
+        - label: config.onReady to take down a loader
+        - label: --sf-* custom properties for theming
+        - label: Scene CTAs (ctaHref)
+        - label: Custom scene builders using the rng from their options
+
+  - type: textarea
+    id: missing
+    attributes:
+      label: What did you have to write yourself, or miss?
+      description: >-
+        A wrapper, a loader, a workaround. This is the field that shapes what comes next
+        (a React / Next.js wrapper is on the roadmap).
+
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Listing
+      options:
+        - label: It is fine to link this from the README's gallery.

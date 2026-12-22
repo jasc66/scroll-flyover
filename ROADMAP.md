@@ -61,7 +61,8 @@ item below follows:
    Validated by moving TechInsight onto it with identical frames before and after.
 4. **Measure depth of field on an integrated GPU.** Only measured on an Apple M2.
 5. **Ask the consumers what they are building** before freezing more API surface. A
-   "Showcase" issue template is the cheapest channel.
+   "Showcase" issue template is the cheapest channel. The template is in place
+   (`.github/ISSUE_TEMPLATE/showcase.yml`); still to do: read what comes in before item 6.
 6. **Scene recipes as executable code** instead of markdown. Last: it freezes the most
    API, and it is still the most speculative piece.
 

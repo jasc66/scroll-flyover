@@ -558,11 +558,16 @@ static fallback**: the engine degrades silently between the two, so the same
 description can mean two unrelated problems. The
 [bug report form](.github/ISSUE_TEMPLATE/bug_report.yml) asks for both.
 
+Built something with it? The
+[showcase form](.github/ISSUE_TEMPLATE/showcase.yml) is the quickest way to say so, and
+what people build decides which API gets frozen next (see [`ROADMAP.md`](ROADMAP.md)).
+
 ## Author
 
-Built and maintained by **Alonso Salguero C.** —
-[alonso-portafolio-scrollflyover.vercel.app](https://alonso-portafolio-scrollflyover.vercel.app/),
-which is itself a flyover built with this skill (the six screenshots at the top of this
+Built and maintained by **Alonso Salguero C.** ([alonsosalguero.com](https://alonsosalguero.com/)).
+The flyover portfolio at
+[alonso-portafolio-scrollflyover.vercel.app](https://alonso-portafolio-scrollflyover.vercel.app/)
+is itself a flyover built with this skill (the six screenshots at the top of this
 README are that site) and the build `references/production-lessons.md` comes from.
 
 ## License
