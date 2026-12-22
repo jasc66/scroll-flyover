@@ -13,6 +13,8 @@ are unaffected by upgrades here until they are regenerated.
 
 ## [Unreleased]
 
+## [1.11.1] - 2026-12-22
+
 Nothing in the published package changes: the engine, `SKILL.md`, `references/` and the
 installer are untouched, so a page draws exactly what it drew on 1.11.0.
 
