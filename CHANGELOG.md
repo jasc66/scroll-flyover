@@ -13,6 +13,22 @@ are unaffected by upgrades here until they are regenerated.
 
 ## [Unreleased]
 
+Nothing in the published package changes: the engine, `SKILL.md`, `references/` and the
+installer are untouched, so a page draws exactly what it drew on 1.11.0.
+
+### Changed
+
+- Development dependencies: `three` and `@types/three` 0.186 → 0.188, `playwright`
+  1.63 → 1.66, `@arethetypeswrong/cli` 0.18.5 → 0.18.6. The lockfile no longer pulls a
+  `semver` with a ReDoS advisory (dev-only, never shipped). The declared peer range
+  (`three >=0.152.0`) is unchanged and CI still holds both ends of it.
+- `author.url` in `package.json` points to alonsosalguero.com.
+
+### Added
+
+- A **Showcase** issue form (`.github/ISSUE_TEMPLATE/showcase.yml`), roadmap item 5: what
+  consumers build, which entry points and options they use, and what they missed.
+
 ## [1.11.0] - 2026-10-14
 
 What putting a production site (TechInsight, blog-tecno.vercel.app) into the demo
